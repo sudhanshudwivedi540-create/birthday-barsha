@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Barsha!</title>
+    <style>
+        :root {
+            --pink-bg: #ffe4f0;
+            --dark-pink: #ff85a1;
+            --accent-pink: #ff4d6d;
+            --text-color: #4a4a4a;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--pink-bg);
+            color: var(--text-color);
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* --- Common Elements --- */
+        .section {
+            min-height: 100vh;
+            width: 100%;
+            max-width: 450px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;
+            position: relative;
+        }
+
+        h1 { color: var(--accent-pink); font-size: 2.5rem; margin-bottom: 10px; }
+        p { line-height: 1.6; }
+
+        .btn {
+            background-color: var(--accent-pink);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px rgba(255, 77, 109, 0.3);
+            transition: transform 0.2s;
+        }
+
+        .btn:hover { transform: scale(1.05); }
+
+        /* --- Landing Page --- */
+        .pixel-art { width: 100px; margin: 20px; }
+        
+        /* --- Letter Section --- */
+        .letter-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            font-family: 'Brush Script MT', cursive;
+            font-size: 1.3rem;
+        }
+
+        /* --- Cassette Section --- */
+        .cassette {
+            background: #f0fdf4;
+            border: 2px solid #ddd;
+            border-radius: 15px;
+            padding: 15px;
+            width: 90%;
+            margin: 10px 0;
+            position: relative;
+        }
+        .play-btn {
+            background: var(--accent-pink);
+            width: 40px; height: 40px;
+            border-radius: 50%;
+            display: inline-block;
+            color: white; line-height: 40px;
+        }
+
+        /* --- Photo Section --- */
+        .photo-stack {
+            background: white;
+            padding: 10px 10px 40px 10px;
+            transform: rotate(-3deg);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+        .photo-stack img { width: 100%; border-radius: 5px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="section" id="start">
+        <p style="color: var(--dark-pink); font-style: italic;">Hey i have made something special for you...</p>
+        <h1>Happy Birthday Barsha! 🎂</h1>
+        <div class="pixel-art">✨💖✨</div>
+        <div class="letter-card" style="font-family: sans-serif; font-size: 1rem;">
+            <div style="display:flex; gap:5px; margin-bottom:10px;">
+                <span style="color:#ff5f56">●</span><span style="color:#ffbd2e">●</span><span style="color:#27c93f">●</span>
+            </div>
+            A little reminder of what this day feels like with you.
+            <p style="color: var(--accent-pink);">Tap below when you're ready ✨</p>
+        </div>
+        <button class="btn" onclick="scrollToSection('letter')">Open This 💖 ➔</button>
+    </div>
+
+    <div class="section" id="letter">
+        <div class="letter-card">
+            <h3 style="color: var(--accent-pink);">Hey Barsha 💝</h3>
+            <p>I wanted to do something special today, simply because you matter to me. Birthdays aren't just about celebrations—they are about choosing to appreciate someone special in the quiet moments.</p>
+            <p>I admire the way you care, understand, and bring calm positivity into my world. Being around you feels safe, natural, and real.</p>
+            <p>I appreciate your honesty, your kindness, and the way you show up as yourself. I’m so glad to see where this connection grows.</p>
+            <p>No pressure, no expectations—just something sincere, from the heart.</p>
+            <p style="color: var(--dark-pink);">Always 🤍</p>
+        </div>
+        <button class="btn" onclick="scrollToSection('music')">Keep Going ✨ ➔</button>
+    </div>
+
+    <div class="section" id="music">
+    <h2 style="color: var(--accent-pink);">A Birthday Playlist 🎵</h2>
+
+    <!-- Waalian -->
+    <div class="cassette">
+        <strong>Waalian</strong><br>
+        <small>Some feelings feel calm and deep 💫</small><br><br>
+        <a href="https://open.spotify.com/track/3sTN90bIP2cJ1783ctHykO"
+           target="_blank"
+           class="play-btn">▶</a>
+    </div>
+
+    <!-- Lag Jaa Gale -->
+    <div class="cassette" style="background:#fff5f5;">
+        <strong>Lag Jaa Gale</strong><br>
+        <small>Because closeness matters 🤍</small><br><br>
+        <a href="https://open.spotify.com/track/0LrKPY7xP8yJYONmEm9iHz"
+           target="_blank"
+           class="play-btn">▶</a>
+    </div>
+
+    <!-- Billionera -->
+    <div class="cassette">
+        <strong>Billionera</strong><br>
+        <small>For that confident, shining vibe ✨</small><br><br>
+        <a href="https://open.spotify.com/track/2Fxmhks0bxGSBdJ92vM42m"
+           target="_blank"
+           class="play-btn">▶</a>
+    </div>
+
+    <button class="btn" onclick="scrollToSection('photos')">Next ✨ ➔</button>
+    </div>
+
+        <button class="btn" onclick="scrollToSection('photos')">Next ✨ ➔</button>
+    </div>
+
+    <div class="section" id="photos">
+        <div class="photo-stack">
+            <img src="https://placekitten.com/300/300" alt="Cute Cat 1">
+            <p>Us? 🥺</p>
+        </div>
+
+        <div class="photo-stack" style="transform: rotate(3deg);">
+            <img src="https://placekitten.com/301/301" alt="Cute Cat 2">
+            <p>See i brought you flowers 💖</p>
+        </div>
+
+        <button class="btn" onclick="scrollToSection('final')">One Last Thing ✨ ➔</button>
+    </div>
+
+    <div class="section" id="final">
+        <div class="letter-card">
+            <h2 style="color: var(--accent-pink);">Final Birthday Thought</h2>
+            <p>Hey, this wasn't about perfection, just honesty.</p>
+            <p>I wanted you to feel appreciated today.</p>
+            <p><strong>Whatever comes next, I'm glad this moment exists.</strong></p>
+        </div>
+    </div>
+
+    <script>
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+  </html>
